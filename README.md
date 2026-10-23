@@ -12,6 +12,8 @@
 
 > A UGC video ad factory for [Claude Code](https://claude.com/claude-code). It interviews you, locks a reusable AI creator and your product as Higgsfield Elements, generates ratio-matched keyframes, renders the motion with Seedance 2.0, and stitches a finished short-form ad. Ships with 15 genre style skills so every clip gets genre-correct prompt craft.
 
+**Want UGC ads like this made on autopilot?** Join [CC Strategic AI +](https://www.skool.com/cc-strategic-ai-plus/about): my 27-day Claude Code mastery program with a 1-click install setup file, and you work with us to land your first AI client in 90 days, or your money back.
+
 Step-by-step guide and setup walkthrough: [UGC Factory guide on charlieautomates.com](https://charlieautomates.com/resources/ugc-factory/)
 
 ---
@@ -105,4 +107,4 @@ MIT. See [LICENSE](LICENSE).
 
 Built by [Charles J Dove](https://github.com/charlesdove977) / [Charlie Automates](https://charlieautomates.com).
 
-More free Claude Code tools: [charlieautomates.com](https://charlieautomates.com/free-resources/)
+More free Claude Code tools: [charlieautomates.com](https://charlieautomates.com/free-resources/) · Go deeper inside [CC Strategic AI +](https://www.skool.com/cc-strategic-ai-plus/about)
